@@ -114,7 +114,7 @@ If provided `NaN` as any argument, the function returns `NaN`.
 var y = quantile( NaN, 1.0 );
 // returns NaN
 
-y = quantile( 0.0, NaN);
+y = quantile( 0.0, NaN );
 // returns NaN
 ```
 
